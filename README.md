@@ -1,5 +1,7 @@
 # ChromeBookmarkToggleRaycast
 
+https://github.com/user-attachments/assets/6cb91143-b8ba-43d0-9aea-3e9083f50d2c
+
 A [Raycast](https://www.raycast.com/) script command that toggles Chrome's bookmarks side panel with a single keystroke.
 
 Chrome's Bookmarks side-panel button has no built-in keyboard shortcut. This project uses the macOS Accessibility API to find and press that toolbar control programmatically, without hardcoded screen coordinates.
