@@ -10,6 +10,7 @@ Chrome's Bookmarks side-panel button has no built-in keyboard shortcut. This pro
 - [Raycast](https://www.raycast.com/)
 - Google Chrome
 - The Bookmarks side-panel button visible in Chrome's toolbar
+  Chrome > Settings > Appearance > Customize your toolbar > Bookmarks
 - Xcode Command Line Tools (`xcode-select --install`)
 
 ## Installation
@@ -58,6 +59,7 @@ Open Raycast and run `Toggle Chrome Bookmarks`, or assign it a hotkey in Raycast
 
 - This command assumes an English Chrome UI because it matches the term `Bookmarks` in the accessibility tree.
 - The Bookmarks button needs to be pinned and visible in Chrome's toolbar.
+  Chrome > Settings > Appearance > Customize your toolbar > Bookmarks
 - The current implementation favors reliability over aggressive micro-optimizations.
 
 ## Rebuilding
